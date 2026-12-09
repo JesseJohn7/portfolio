@@ -16,18 +16,28 @@ export const projects = [
     url: "https://favic.vercel.app/",
     desc: "An NPM package that generates custom favicons from a single prompt, making favicon creation simple and effortless.",
   },
+
+   {
+    title: "Clipio",
+    img: "clipi.png",
+    url: "https://clipio-tau.vercel.app/",
+    desc: "Download videos from TikTok, Instagram, X, Facebook and other social platforms.",
+  },
+
   {
     title: "SayCommit",
     img: "/saycommit.png",
     url: "https://saycommit.vercel.app/",
     desc: "A free, open-source AI-powered CLI tool that generates Git commit messages, commits changes and pushes to GitHub with one command.",
   },
-  {
-    title: "Clipio",
-    img: "clipi.png",
-    url: "https://clipio-tau.vercel.app/",
-    desc: "Download videos from TikTok, Instagram, X, Facebook and other social platforms.",
+
+ {
+    title: "SayCommit",
+    img: "/exitvalue.png",
+    url: "https://exitvalue.vercel.app/",
+    desc: "A platform that helps users make informed decisions about their investments.",
   },
+
   {
     title: "Flexvest",
     img: "flex.png",
