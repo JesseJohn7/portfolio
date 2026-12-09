@@ -150,7 +150,7 @@ export const skills = [
 
 export const experience = [
   {
-    date: "May 2026 – Present",
+    date: "May 2026 – November 2026",
     role: "Core Contributor",
     org: "Drips Wave (Remote)",
     points: [
