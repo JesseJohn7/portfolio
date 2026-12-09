@@ -5,7 +5,7 @@ const experiences = [
   {
     role: "Core Contributor",
     company: "Drips Wave (Remote)",
-    duration: "May 2026 – Present",
+    duration: "May 2026 – November 2026",
     details: [
       "Contribute to open-source Rust/Soroban smart contract codebases across multiple organizations as part of the Drips Wave program.",
       "Debug and resolve Rust build and CI/CD pipeline issues, ensuring GitHub Actions workflows pass reliably across contributed repositories.",
