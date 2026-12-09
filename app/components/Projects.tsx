@@ -14,7 +14,7 @@ const projectsData = [
     title: 'Clipio',
     description: 'Web app to download videos from TikTok, Instagram, X, Facebook, and YouTube in full quality with an easy-to-use interface',
     image: '/images/clipi.png',
-    link: 'https://clipio-tau.vercel.app/',
+    link: 'https://clipio.online',
   },
   {
     title: 'Sabiskill',
