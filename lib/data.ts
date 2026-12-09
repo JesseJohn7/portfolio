@@ -24,7 +24,7 @@ export const projects = [
   },
   {
     title: "Clipio",
-    img: "clipio.png",
+    img: "clipi.png",
     url: "https://clipio-tau.vercel.app/",
     desc: "Download videos from TikTok, Instagram, X, Facebook and other social platforms.",
   },
