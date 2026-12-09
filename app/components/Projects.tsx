@@ -22,6 +22,15 @@ const projectsData = [
     image: '/images/sabi.png',
     link: 'https://sabiskill.vercel.app/',
   },
+
+   {
+    title: 'Exitvalue',
+    description: 'Exitvalue is a platform that helps users make informed decisions about their investments by providing real-time market data and analytics.',
+    image: '/images/exitvalue.png',
+    link: 'https://exitvalue.vercel.app/',
+  },
+
+
   {
     title: 'Readify',
     description: 'An Ai Powered Readme Generator that creates comprehensive README files for GitHub projects based on user input and project details.',
