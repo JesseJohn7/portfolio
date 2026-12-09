@@ -32,7 +32,7 @@ export const projects = [
   },
 
  {
-    title: "SayCommit",
+    title: "exitvalue",
     img: "/exitvalue.png",
     url: "https://exitvalue.vercel.app/",
     desc: "A platform that helps users make informed decisions about their investments.",
