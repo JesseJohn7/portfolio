@@ -1,29 +1,9 @@
-import { createElement } from "react";
 import type { IconType } from "react-icons";
-import { IconBase } from "react-icons/lib";
 import {
   SiJavascript, SiTypescript, SiReact, SiNextdotjs, SiNodedotjs, SiExpress,
   SiPython, SiRust, SiTailwindcss, SiGit, SiGithub, SiMongodb, SiFirebase,
   SiSupabase, SiWeb3Dotjs, SiVercel, SiRailway, SiRender, SiFramer, SiClerk, SiGreensock,
 } from "react-icons/si";
-
-const SiBase44: IconType = (props) =>
-  createElement(
-    IconBase,
-    { attr: { viewBox: "0 0 24 24", fill: "currentColor" }, ...props },
-    createElement(
-      "text",
-      {
-        x: 12,
-        y: 17,
-        textAnchor: "middle",
-        fontSize: 14,
-        fontWeight: 700,
-        fontFamily: "Arial, sans-serif",
-      },
-      "44"
-    )
-  );
 
 export const skills: { name: string; Icon: IconType; color?: string }[] = [
   { name: "JavaScript", Icon: SiJavascript, color: "#F7DF1E" },
@@ -47,5 +27,4 @@ export const skills: { name: string; Icon: IconType; color?: string }[] = [
   { name: "Framer Motion", Icon: SiFramer, color: "#0055FF" },
   { name: "Clerk", Icon: SiClerk, color: "#6C47FF" },
   { name: "GSAP", Icon: SiGreensock, color: "#88CE02" },
-  { name: "Base44", Icon: SiBase44, color: "#FF6A00" },
-];
+]; 
