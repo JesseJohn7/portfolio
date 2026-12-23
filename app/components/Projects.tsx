@@ -30,6 +30,25 @@ const projectsData = [
     link: 'https://exitvalue.vercel.app/',
   },
 
+    {
+    title: 'PayAm',
+    description: 'Pay Nigerian airtime, data, electricity and TV bills with USDC on Stellar. A testnet demo with simulated bill delivery.',
+    image: '/images/payam.png',
+    link: 'https://payam-eta.vercel.app/',
+  },
+  {
+    title: 'Hasp',
+    description: 'Refundable commitment deposits for events and workshops, built on Nervos Fiber hold invoices. A testnet project co-built with Hickson.',
+    image: '/images/home.png',
+    link: 'https://hasp-workshops.vercel.app/',
+  },
+  {
+    title: 'DuoScroll',
+    description: 'Learn languages through short videos, with AI-generated questions.',
+    image: '/images/duoscrolls.png',
+    link: 'https://duoscrolls.vercel.app/',
+  },
+
 
   {
     title: 'Readify',
