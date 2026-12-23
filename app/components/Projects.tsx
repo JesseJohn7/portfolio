@@ -44,7 +44,7 @@ const projectsData = [
   },
   {
     title: 'DuoScroll',
-    description: 'Learn languages through short videos, with AI-generated questions.',
+    description: 'Watch youtube videos in sync with someone far away. Create a room, share the link, and play, pause and seek togethertions.',
     image: '/images/duoscrolls.png',
     link: 'https://duoscrolls.vercel.app/',
   },
