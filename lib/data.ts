@@ -1,4 +1,3 @@
-
 export const profile = {
   name: "Jesse John",
   handle: "jesse_can_code",
@@ -11,33 +10,47 @@ export const profile = {
 
 export const projects = [
   {
+    title: "PayAm",
+    img: "payam.png",
+    url: "https://payam-eta.vercel.app/",
+    desc: "Pay Nigerian bills with USDC on Stellar. Testnet demo with simulated bill delivery.",
+  },
+  {
+    title: "Hasp",
+    img: "home.png",
+    url: "https://hasp-workshops.vercel.app/",
+    desc: "Refundable event deposits on Nervos Fiber testnet, co-built with Hickson.",
+  },
+  {
+    title: "DuoScroll",
+    img: "duoscrolls.png",
+    url: "https://duoscroll.vercel.app/",
+    desc: "Learn languages through short videos, with AI-generated questions.",
+  },
+  {
     title: "Favic",
-    img: "/favic.png",
+    img: "favic.png",
     url: "https://favic.vercel.app/",
     desc: "An NPM package that generates custom favicons from a single prompt, making favicon creation simple and effortless.",
   },
-
-   {
+  {
     title: "Clipio",
     img: "clipi.png",
     url: "https://clipio.online",
     desc: "Download videos from TikTok, Instagram, X, Facebook and other social platforms.",
   },
-
   {
     title: "SayCommit",
-    img: "/saycommit.png",
+    img: "saycommit.png",
     url: "https://saycommit.vercel.app/",
     desc: "A free, open-source AI-powered CLI tool that generates Git commit messages, commits changes and pushes to GitHub with one command.",
   },
-
- {
-    title: "exitvalue",
-    img: "/exitvalue.png",
+  {
+    title: "Exitvalue",
+    img: "exitvalue.png",
     url: "https://exitvalue.vercel.app/",
     desc: "A platform that helps users make informed decisions about their investments.",
   },
-
   {
     title: "Flexvest",
     img: "flex.png",
