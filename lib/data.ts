@@ -24,7 +24,7 @@ export const projects = [
   {
     title: "DuoScroll",
     img: "duoscrolls.png",
-    url: "https://duoscroll.vercel.app/",
+    url: "https://duoscrolls.vercel.app/",
     desc: "Learn languages through short videos, with AI-generated questions.",
   },
   {
