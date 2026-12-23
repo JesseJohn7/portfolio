@@ -184,7 +184,7 @@ export const experience = [
     ],
   },
   {
-    date: "June 2025 – Present",
+    date: "June 2025 – February 2026",
     role: "Founder & CEO",
     org: "Flexvest",
     points: [
@@ -194,7 +194,7 @@ export const experience = [
     ],
   },
   {
-    date: "Nov 2024 – Present",
+    date: "Nov 2024 – December 2025",
     role: "Developer Relations (DevRel)",
     org: "Superteam NG",
     points: [
