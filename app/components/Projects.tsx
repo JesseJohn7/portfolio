@@ -58,7 +58,7 @@ const projectsData = [
   },
   {
     title: 'Mojito',
-    description: 'Mjito Website with cocktail recipes and ingredients.',
+    description: 'Mojito Website with cocktail recipes and ingredients.',
     image: '/images/Mojito.png',
     link: 'https://mojito-dusky.vercel.app/',
   },
